@@ -7,7 +7,9 @@
     "banner-1796985919480-8671.jpg"
   ],
   "quick": null,
-  "images": null,
+  "images": {
+    "uid": "img-uid-1796985990862.png"
+  },
   "prod": null,
   "texts": null
 }
